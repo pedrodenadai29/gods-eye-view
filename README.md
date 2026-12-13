@@ -1,3 +1,5 @@
+> **Fork notice:** Fork of [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view). Original authorship and license notices are preserved. See [ATTRIBUTION.md](ATTRIBUTION.md).
+
 <div align="center">
 
 # 🌐 God's Eye View
